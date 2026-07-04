@@ -90,19 +90,28 @@ InterviewAI/
 Add your application screenshots here.
 
 * Landing Page
-[Landing Page](screenshots/LandingPage.png)
+![Landing Page](screenshots/LandingPage.png)
+![Dashboard Page](screenshots/Dashboard.png)
+![Interview Page](screenshots/InterviewScreen.png)
+![Feedback Page](screenshots/Feedback.png)
 * Login
+![Login Page](screenshots/LoginPage.png)
+
 * Dashboard
+![Dashboard Page](screenshots/Dashboard.png)
+
 * Interview Setup
+![InterviewSetup Page](screenshots/InterviewSetup.png)
+
 * Interview Screen
+![Interview Page](screenshots/InterviewScreen.png)
+
 * Feedback Screen
+![Feedback Page](screenshots/Feedback.png)
+
 * Interview History
+![InterviewHistory Page](screenshots/InterviewHistory.png)
 
-Example:
-
-```md
-![Dashboard](screenshots/dashboard.png)
-```
 
 ---
 
@@ -122,12 +131,6 @@ cd backend
 ```
 
 Configure your `application.properties` with your database credentials and Gemini API key.
-
-Run the application:
-
-```bash
-mvn spring-boot:run
-```
 
 ---
 
@@ -149,7 +152,7 @@ VITE_API_BASE_URL=http://localhost:8080/api
 
 ## 🔑 Environment Variables
 
-### Backend
+### Backend(application.properties)
 
 ```properties
 spring.datasource.url=
@@ -197,18 +200,6 @@ VITE_API_BASE_URL=http://localhost:8080/api
 * Coding interview support
 * Analytics dashboard
 * Export interview reports as PDF
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome. Feel free to fork the repository, create a new branch, and submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ---
 
