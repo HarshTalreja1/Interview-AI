@@ -91,9 +91,7 @@ Add your application screenshots here.
 
 * Landing Page
 ![Landing Page](screenshots/LandingPage.png)
-![Dashboard Page](screenshots/Dashboard.png)
-![Interview Page](screenshots/InterviewScreen.png)
-![Feedback Page](screenshots/Feedback.png)
+
 * Login
 ![Login Page](screenshots/LoginPage.png)
 
