@@ -91,15 +91,15 @@ Add your application screenshots here.
 
 * Landing Page
 ![Landing Page](screenshots/LandingPage.png)
-
+<!-- 
 * Login
-![Login Page](screenshots/LoginPage.png)
+![Login Page](screenshots/LoginPage.png) -->
 
 * Dashboard
 ![Dashboard Page](screenshots/Dashboard.png)
-
+<!-- 
 * Interview Setup
-![InterviewSetup Page](screenshots/InterviewSetup.png)
+![InterviewSetup Page](screenshots/InterviewSetup.png) -->
 
 * Interview Screen
 ![Interview Page](screenshots/InterviewScreen.png)
@@ -107,8 +107,8 @@ Add your application screenshots here.
 * Feedback Screen
 ![Feedback Page](screenshots/Feedback.png)
 
-* Interview History
-![InterviewHistory Page](screenshots/InterviewHistory.png)
+<!-- * Interview History
+![InterviewHistory Page](screenshots/InterviewHistory.png) -->
 
 
 ---
